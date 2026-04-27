@@ -6,7 +6,7 @@
     --branco: #FFFFFF;
     --botao-ativo: #ff0055;
     --botao-inativo: rgba(1, 38, 245, 0.5);
-    --texto-fundo: rgba(247, 54, 160, 0.3);
+    --texto-fundo: rgba(236, 29, 143, 0.3);
 }
 
 body {
@@ -58,4 +58,19 @@ body {
 
 .botoes {
     display: block;
+}
+@media screen and (min-width: 768px ){
+    .botoes{
+        display: flex;
+    }
+    .botao:last-child{
+        border-radius:0 40px 0 0;
+    }
+    .botao:first-child{
+        border-radius: 40px 0 0 0;
+    }
+    .ativo{
+        background-color: var(--botao-ativo);
+        border-bottom: 4px solid var(--verde);
+    }
 }
